@@ -1,11 +1,11 @@
 // Generado por build.mjs: no editar a mano.
 // Service worker: permite usar la web sin conexión e instalarla en el móvil.
-const VERSION = "findes-20261126b";
+const VERSION = "ambiental-20261214";
 const BASE = "canuto-base-" + VERSION;
 const EXTRA = "canuto-extra-" + VERSION;   // fotos grandes y tipografías, al verlas
 const TESELAS = "canuto-mapa";  // teselas del mapa ya vistas
 const MAX_TESELAS = 300;
-const PRECACHE = ["./","index.html","en.html","styles.v4.css","app.js","reservas.v3.js","merch.v6.js","reservas-validacion.js","vendor/leaflet/leaflet.js","vendor/leaflet/leaflet.css","manifest.json","favicon-32.png","favicon-180.png","icon-192.png","icon-512.png","img/logo.png","img/logo-claro.png","img/marca-clara.png","img/marca.png","img/agua-turquesa-800.jpg","img/banos-boveda-800.jpg","img/barranco-800.jpg","img/cueva-800.jpg","img/edificio-camino-800.jpg","img/paredes-karsticas-800.jpg","img/poza-800.jpg","img/prado-farallon-800.jpg","img/sendero-canuto-800.jpg"];
+const PRECACHE = ["./","index.html","en.html","styles.v5.css","app.js","reservas.v3.js","merch.v6.js","reservas-validacion.v2.js","compromiso-ambiental/","environmental-commitment/","ambiental.js","vendor/leaflet/leaflet.js","vendor/leaflet/leaflet.css","manifest.json","favicon-32.png","favicon-180.png","icon-192.png","icon-512.png","img/logo.png","img/logo-claro.png","img/marca-clara.png","img/marca.png","img/agua-turquesa-800.jpg","img/banos-boveda-800.jpg","img/barranco-800.jpg","img/cueva-800.jpg","img/edificio-camino-800.jpg","img/paredes-karsticas-800.jpg","img/poza-800.jpg","img/prado-farallon-800.jpg","img/sendero-canuto-800.jpg"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(BASE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
@@ -68,6 +68,12 @@ self.addEventListener("fetch", (e) => {
   }
 
   if (url.origin !== self.location.origin) return;
+
+  // Datos de jornadas ambientales: siempre primero la red (plazas y convocatorias al día).
+  if (url.pathname.endsWith("/jornadas.json")) {
+    e.respondWith(fetch(req).then((res) => guardar(EXTRA, req, res)).catch(() => caches.match(req, { ignoreSearch: true })));
+    return;
+  }
 
   // Archivos propios: caché de la versión exacta (con su ?v=) y actualización en
   // segundo plano. Sin red se sirve cualquier copia guardada y, si una foto grande
