@@ -1,0 +1,43 @@
+{
+  "_ayuda": "Datos del programa de compromiso ambiental. Los lee ambiental.js en /compromiso-ambiental/ y /environmental-commitment/. Inscripciones ambientales: gratuitas y separadas de las reservas de rutas (reservas.js). Mientras 'convocatorias' esté vacío se muestra el estado vacío. Una convocatoria solo admite inscripciones si estado = 'abierta', colaboracionConfirmada = true, autorizaciones = true, la fecha no ha pasado, no ha vencido cierreInscripcion y quedan plazas. Los textos pueden ser una cadena o un objeto {\"es\": ..., \"en\": ...}. Ver '_plantillaConvocatoria' (no se muestra en la web).",
+  "envio": {
+    "inscripciones": null,
+    "correoConfirmacion": false,
+    "propuestas": null
+  },
+  "privacidad": { "url": null },
+  "convocatorias": [],
+  "indicadores": {
+    "actualizado": null,
+    "residuos": null,
+    "plantas": null,
+    "participantes": null,
+    "jornadas": null
+  },
+  "_plantillaConvocatoria": {
+    "id": "identificador-unico",
+    "iniciativa": "recogida-residuos | reforestacion | recuperacion-senderos | limpieza-rios | cuidado-reforestadas",
+    "estado": "pendiente | abierta | cerrada | cancelada | finalizada",
+    "colaboracionConfirmada": false,
+    "autorizaciones": false,
+    "entidadColaboradora": null,
+    "nombre": { "es": "", "en": "" },
+    "fecha": "AAAA-MM-DD",
+    "horaInicio": "HH:MM",
+    "horaFin": "HH:MM",
+    "duracion": null,
+    "puntoEncuentro": { "es": "", "en": "" },
+    "plazas": 0,
+    "inscritos": 0,
+    "edadMinima": null,
+    "materialNecesario": { "es": [], "en": [] },
+    "materialProporcionado": { "es": [], "en": [] },
+    "requisitos": { "es": [], "en": [] },
+    "seguridad": { "es": [], "en": [] },
+    "condiciones": { "es": "", "en": "" },
+    "cierreInscripcion": "AAAA-MM-DDTHH:MM",
+    "camposAdicionales": [
+      { "id": "ejemplo", "tipo": "texto | numero | seleccion | casilla", "obligatorio": false, "etiqueta": { "es": "", "en": "" }, "opciones": [{ "valor": "", "etiqueta": { "es": "", "en": "" } }] }
+    ]
+  }
+}

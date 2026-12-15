@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;600;700&display=swap">
-  <link rel="stylesheet" href="styles.v4.css">
+  <link rel="stylesheet" href="styles.v5.css">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 </head>
 <body>
@@ -43,6 +43,7 @@
           <li><a href="#preguntas">Preguntas</a></li>
           <li><a href="#material">Material</a></li>
           <li><a href="#reservas">Solicitar fecha</a></li>
+          <li><a href="compromiso-ambiental/">Compromiso ambiental</a></li>
         </ul>
       </nav>
       <a class="idioma" href="en.html" hreflang="en" lang="en" aria-label="Read this page in English"><span aria-hidden="true">EN</span></a>
@@ -470,6 +471,7 @@
     <div class="envoltura">
       <p><strong>Canuto de la Utrera Tours</strong> · Sierra de la Utrera · Casares y Manilva, Málaga</p>
       <p>Proyecto en desarrollo. Datos de rutas tomados de tracks públicos de Wikiloc como referencia.</p>
+      <p><a class="pie-enlace" href="compromiso-ambiental/">Compromiso ambiental</a></p>
       <p><a class="pie-idioma" href="en.html" hreflang="en" lang="en">English</a></p>
     </div>
     <div class="qds-credit" style="text-align:center;padding:22px 0 20px"><span style="display:inline-flex;flex-direction:column;align-items:center;gap:8px;line-height:1"><span style="font:500 10px/1.2 system-ui,-apple-system,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:currentColor;opacity:.65">Diseñado y desarrollado por</span><img src="img/quiros-digital-agency-oscuro.webp" alt="Quiros Digital Agency" width="140" height="53" loading="lazy" style="display:block;width:140px;height:auto"></span></div>
@@ -486,7 +488,7 @@
   <script id="datos-reservas" type="application/json">{"idioma":"es","locale":"es-ES","textos":{"diasSalida":"Días de salida: {dias}.","plaza":"plaza","plazas":"plazas","disponible":"disponible","completa":"Completa","noDisponible":"No disponible","sinFechas":"Por ahora no hay fechas abiertas para esta ruta.","sinFechasMes":"No hay fechas disponibles este mes.","irProxima":"Ir a la próxima fecha disponible","fechaMes":"fecha disponible este mes.","fechasMes":"fechas disponibles este mes.","ruta":"Ruta","fecha":"Fecha","plazasLibres":"Plazas libres","enviando":"Enviando…","enviar":"Enviar solicitud","persona":"persona","personas":"personas","errorEnvio":"No se ha podido enviar la solicitud. Revisa tu conexión e inténtalo de nuevo."},"rutas":[{"id":"ruta-facil","nombre":"Canuto de la Utrera y Baños de la Hedionda"},{"id":"ruta-dificil","nombre":"Baños, Poza de la Paloma, Torcal y Canuto"},{"id":"ruta-moderada","nombre":"Baños de la Hedionda, Molino Cancón y Canuto de la Utrera"}],"calendario":{"desde":2026,"hasta":2027},"diasSemana":[5,6,0],"disponibilidad":[],"envio":{"endpoint":null},"privacidad":{"url":null}}</script>
   <script id="datos-material" type="application/json">{"idioma":"es","locale":"es-ES","textos":{"noDisponible":"no disponible","diasSalida":"Días de salida: {dias}.","fechaElegida":"Fecha elegida: {fecha}.","sinFecha":"Elige un día en el calendario.","mostrando":"Mostrando {a}–{b} de {n}","anadido":"{nombre} añadido a tu reserva","quitado":"{nombre} quitado de tu reserva","pausar":"Pausar el carrusel","reanudar":"Reanudar el carrusel","verReserva":"Ver mi reserva ({n})","mas":"Añadir una unidad de","menos":"Quitar una unidad de","quitar":"Quitar","quitarDe":"Quitar de la reserva:","cantidad":"Cantidad","sinMaterial":"Añade al menos un artículo a tu reserva.","enviando":"Enviando…","enviar":"Enviar reserva","errorEnvio":"No se ha podido enviar la reserva. Revisa tu conexión e inténtalo de nuevo.","exito":"{n} {u} para la ruta «{ruta}», el {fecha}.","unidad":"unidad","unidades":"unidades","anadir":"Reservar"}}</script>
   <script id="datos-app" type="application/json">{"de":"de","offline":"Sin conexión: el mapa necesita internet para cargar. Los lugares de referencia están en la lista."}</script>
-  <script src="reservas-validacion.js" defer></script>
+  <script src="reservas-validacion.v2.js" defer></script>
   <script src="reservas.v3.js" defer></script>
   <script src="merch.v6.js" defer></script>
   <script src="vendor/leaflet/leaflet.js" defer></script>
